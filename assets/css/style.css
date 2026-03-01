@@ -1,0 +1,346 @@
+/* ------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------- GLOBALS -----------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------ */
+body {
+  font-size: 16px;
+}
+
+.container {
+  max-width: 1135px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 54px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 28px;
+  line-height: 38px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+h3 {
+  font-size: 24px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+h4 {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+h4:hover {
+  text-decoration: underline;
+}
+
+section {
+  margin-bottom: 80px;
+}
+
+.hidden {
+  display: none;
+}
+
+.red {
+  color: red;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------- HEADER -----------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------ */
+
+header img {
+  width: 200px;
+}
+.hidden-icon {
+  display: none;
+}
+header .container {
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+header nav ul {
+  display: flex;
+  gap: 20px;
+  font-weight: bold;
+  align-items: center;
+}
+
+header nav ul > li {
+  display: flex;
+  gap: 5px;
+}
+
+header nav button {
+  color: white;
+  background-color: black;
+  height: 40px;
+  border-radius: 20px;
+  padding: 5px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------- MAIN -----------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------ */
+
+h1 > span {
+  color: #ff5d5d;
+}
+.under-title {
+  color: #333333;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.under-title a {
+  color: #333333;
+}
+
+main nav ul {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+main nav ul li {
+  border: 1px solid black;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  flex: 1;
+  border-radius: 10px;
+  line-height: 20px;
+}
+
+/* ------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------- PICTURES -----------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------ */
+.pictures {
+  display: flex;
+  height: 430px;
+  gap: 2px;
+}
+.pictures .left-side {
+  flex: 5;
+}
+.pictures .left-side img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.pictures > .right-side {
+  flex: 4;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.pictures > .right-side > img {
+  height: calc(50% - 1px);
+  width: 100%;
+  object-fit: cover;
+}
+/* ------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+----------------------------------------------------- IMMANQUABLES -----------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------
+------------------------------------------------------------------------------------------------------------------ */
+
+.immanquables {
+  display: flex;
+  gap: 20px;
+}
+
+aside {
+  flex: 1;
+  padding-right: 20px;
+}
+
+aside p {
+  font-size: 18px;
+  line-height: 22px;
+  margin-bottom: 20px;
+}
+
+aside a {
+  font-size: 16px;
+  line-height: 18px;
+  color: #545454;
+}
+
+.carrousel {
+  flex: 3;
+  display: flex;
+  overflow-x: scroll;
+  gap: 15px;
+}
+/* Hide scrollbar for Chrome, Safari and Opera */
+.carrousel::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.carrousel {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+
+.carrousel article {
+  flex-shrink: 0;
+  padding-bottom: 10px;
+  width: calc((100% - 30px) / 3);
+}
+
+.main-image {
+  position: relative;
+}
+
+.main-image > img:first-child {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.heart {
+  background-color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hibou {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  background-color: #35e1a1;
+  border-radius: 15px 15px 5px 5px;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.hibou img {
+  width: 30px;
+}
+
+.hibou span {
+  font-size: 10px;
+}
+.rating {
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.rating i {
+  color: #04aa6c;
+}
+.rating span {
+  font-size: 14px;
+  margin-left: 10px;
+}
+
+@media (max-width: 1184px) {
+  .hidden {
+    display: flex;
+  }
+  .pictures {
+    height: 350px;
+  }
+  .pictures .left-side {
+    flex: 7;
+  }
+  main nav ul {
+    flex-wrap: wrap;
+  }
+  main nav ul li {
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex-basis: calc((100% - 30px) / 4);
+  }
+  .carrousel article {
+    width: calc((100% - 30px) / 3.2);
+  }
+  .main-image > img:first-child {
+    width: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    height: auto;
+  }
+}
+
+@media (max-width: 1175px) {
+  .container {
+    margin: 0 20px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .disappeared {
+    display: none;
+  }
+  .pictures {
+    height: 275px;
+  }
+  .pictures .left-side {
+    flex: 9;
+  }
+  .carrousel article {
+    width: calc((100% - 30px) / 2.5);
+  }
+}
+
+@media (max-width: 768px) {
+  .hidden-icon {
+    display: flex;
+  }
+  .removed {
+    display: none;
+  }
+  header img {
+    width: 130px;
+  }
+  main nav ul {
+    flex-wrap: nowrap;
+    overflow: scroll;
+  }
+  main nav ul li {
+    flex-basis: auto;
+  }
+  .immanquables {
+    flex-direction: column;
+  }
+  .carrousel article {
+    width: calc((100% - 30px) / 1.5);
+  }
+}
